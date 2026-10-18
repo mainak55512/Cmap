@@ -120,3 +120,10 @@ Vector *map_keys(Cmap *cmap) {
 	}
 	return keys;
 }
+
+size_t map_len(Cmap *map) {
+	Vector *elems = map_keys(map);
+	size_t len = length(elems) ? length(elems) : 0;
+	vector_free(&elems);
+	return len;
+}
