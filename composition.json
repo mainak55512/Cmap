@@ -19,7 +19,7 @@
         "container": {
             "version": "v0.1.2",
             "remote": "https://github.com/mainak55512/container",
-            "hash": "d37b6a97c1206f6555a0b2fe42e0322deff56ffd"
+            "hash": "a2583f9eeeadb6f3cfa2284ea1d31ef82ae62622"
         },
         "arena": {
             "version": "v0.1.1",
