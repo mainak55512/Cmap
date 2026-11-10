@@ -2,7 +2,7 @@
     "project_name": "cmap",
     "project_language": "c",
     "compiler_path": "gcc",
-    "version": "v0.1.2",
+    "version": "v0.2.0",
     "executable": false,
     "flags": [
         "-O3",
@@ -17,9 +17,9 @@
     "tmpl": {},
     "dependencies": {
         "container": {
-            "version": "v0.1.2",
+            "version": "v0.2.2",
             "remote": "https://github.com/mainak55512/container",
-            "hash": "a2583f9eeeadb6f3cfa2284ea1d31ef82ae62622"
+            "hash": "5692ebad9a09fb635fa42779688be5c77b71d668"
         },
         "arena": {
             "version": "v0.1.1",
