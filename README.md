@@ -39,7 +39,7 @@ This project is configured to be built as a static library using `C99` (or later
 You can add the library to your **[flint](https://github.com/mainak55512/flint)** project directly:
 
 ```bash
-flint add [https://github.com/mainak55512/Cmap@v0.2.0](https://github.com/mainak55512/Cmap@v0.2.0)
+flint add https://github.com/mainak55512/Cmap@v0.2.0
 
 ```
 
